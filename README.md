@@ -39,3 +39,9 @@ This section supplements the maintainer-authored README above. The original text
 - Finding existing GitHub projects for a proposed idea
 - Identifying underserved features in a developer-tool category
 - Validating a generated idea against repositories and research
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
