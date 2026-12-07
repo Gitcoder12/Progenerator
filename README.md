@@ -1,4 +1,19 @@
 # Progenerator
+
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [AI-maintained project notes (secondary — 2026-11-13)](#ai-maintained-project-notes-secondary-2026-11-13) | Chapter |
+| 02 · [Engineering Audit & Handover — 2026-11-17](#engineering-audit-handover-2026-11-17) | Chapter |
+| 03 · [Confirmed findings](#confirmed-findings) | Section |
+| 04 · [Next actions](#next-actions) | Section |
+| 05 · [Examples Used](#examples-used) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
 AI-powered project idea generator. Scans GitHub for what already exists, then uses DeepSeek to find unexplored gaps worth building.
 Live: https://gitcoder12.github.io/Progenerator/
 
@@ -40,8 +55,3 @@ This section supplements the maintainer-authored README above. The original text
 - Identifying underserved features in a developer-tool category
 - Validating a generated idea against repositories and research
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
